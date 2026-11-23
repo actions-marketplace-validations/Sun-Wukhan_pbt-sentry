@@ -25,6 +25,8 @@ jobs:
 
 Locally: `pip install pbt-sentry` (once published), then run `pbt-sentry --command "python -m pytest tests/test_properties.py -q --hypothesis-seed={seed}" --runs 100`.
 
+See it run: [pbt-sentry-demo](https://github.com/Sun-Wukhan/pbt-sentry-demo) is a forkable demo repo. Push anything to a fork and the Action finds the planted bug in the codec, goes red, and uploads the report as an artifact.
+
 ## The method
 
 This packages the workflow behind a series of real property-based bug
